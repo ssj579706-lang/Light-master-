@@ -1,0 +1,6 @@
+{
+  "name": "Light Master",
+  "description": "Futuristic neon electrical puzzle mobile game foundation featuring glowing circuit visuals, loading transition, and interactive home navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
